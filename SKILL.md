@@ -40,7 +40,7 @@ Detailed material lives in `reference/`:
 2. **No fabrication.** Every fact carries a citation: archive, fond / opis / delo / list (or page, frame, entry number) and a stable URL or local file path. Never invent call numbers, dates, names or finer locators. If a locator is unknown, say so.
 3. **Do not take family recollections on faith.** Record them as testimony, attributed to the teller, and verify each one independently. Childhood memories and retold stories are leads, not evidence.
 4. **No bypassing protections.** Do not bypass CAPTCHAs, bot protection, rate limits, logins or paywalls. If a site shows a verification challenge, ask the user to complete it in their own browser, or mark the route pending and continue elsewhere. The user signs in.
-5. **No closed records.** Do not try to access restricted, classified or privacy-closed files. For records that are not online, draft an archive request; send it only with the user's explicit approval.
+5. **No closed records.** Do not try to access restricted, classified or privacy-closed files. For records that are not online, prepare an archive request; send it only with the user's explicit approval.
 6. **Ask before installing third-party code**, models, browser extensions or MCP servers. Prefer local tools. Never upload the user's scans, documents, photos or DNA data to third-party services without explicit permission.
 7. **Never change shared or online trees** and never accept online-tree hints automatically. Produce local files; the user decides where they go.
 8. **A search miss is not proof of absence.** Say "not found" only within coverage you actually checked, and state the gaps.
@@ -160,7 +160,7 @@ Full rules: `reference/reading-rules.md`.
 ## Optional local tools
 
 Only with the user's consent, and only locally:
-- Local handwriting recognition for pre-reform Russian manuscripts (for example CRNN-finetuned) to draft long runs of scans; verify every name on the image.
+- Local handwriting recognition for pre-reform Russian manuscripts (for example CRNN-finetuned) to produce first-pass readings of long runs of scans; verify every name on the image.
 - A Tesseract model for **printed** pre-reform Russian (for example iskra_ocr) for gazetteers, memorial books and directories.
 - ImageMagick or Pillow for cropping and enlarging.
 - Local GEDCOM checkers.
@@ -169,4 +169,4 @@ Cloud transcription services that receive the scans are not used unless the user
 
 ## When routes run out
 
-Summarise once what is established, what is unknown and what was covered; list the steps that need the user (login, archive request, relatives' documents) separately; save the plan and draft archive letters for later.
+Summarise once what is established, what is unknown and what was covered; list the steps that need the user (login, archive request, relatives' documents) separately; save the plan and prepare archive letters for later.

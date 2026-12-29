@@ -11,6 +11,8 @@
 - `reference/reading-rules.md` — правила чтения метрических книг, ревизских сказок, исповедных росписей и печатных дореформенных текстов.
 - `reference/sources.md` — источники по России, Беларуси, Украине, Польше, Карелии/Олонецкой губернии, Сибири и Ленинграду/блокаде, с заметками о доступе.
 - `reference/case-registers.md` — структура папки дела, колонки реестров и шаблоны.
+- `LICENSE` — лицензия MIT этого репозитория.
+- `NOTICE.md` — уведомления третьих сторон.
 
 Жёсткие правила: не исследовать живых людей; ничего не выдумывать и указывать фонд/опись/дело/лист и URL; не верить семейным воспоминаниям на слово, а проверять их; не обходить защиту сайтов; не пытаться получить закрытые документы; спрашивать перед установкой чужого кода; не менять общие онлайн-деревья.
 
@@ -51,15 +53,13 @@
 
 ### Лицензии
 
-- MIT и Apache-2.0 разрешают копирование и переработку с сохранением уведомлений. Если скилл будет распространяться, приложите тексты лицензий MIT исходных проектов и уведомление Apache-2.0.
-- CC BY 4.0 требует указания авторства; источник указан в таблице.
-- **PolyForm Noncommercial 1.0.0** (family-tree-builder) разрешает использование только в некоммерческих целях. Поэтому приёмы этого проекта только пересказаны, без копирования текста. Для личного некоммерческого использования это допустимо; при публикации или коммерческом использовании стоит перепроверить.
-- **GPL-3.0** (isaac-familysearch) требует, чтобы производные работы распространялись под GPL. Взят только пересказ одной особенности поиска, код не использован.
+Этот репозиторий распространяется по лицензии MIT; текст — в файле `LICENSE`.
+Сторонние уведомления собраны в `NOTICE.md`. Проекты с лицензиями PolyForm Noncommercial и GPL-3.0 дали только пересказанные идеи: скопированного текста или кода из них нет.
 
 ### Установка
 
 1. Просмотрите файлы.
-2. Скопируйте папку `ex-ussr-genealogy-research` (SKILL.md, README.md, reference/) в каталог скиллов вашего агента, например `~/.claude/skills/` или каталог скиллов используемой среды.
+2. Скопируйте папку `ex-ussr-genealogy-research` (SKILL.md, README.md, LICENSE, NOTICE.md, reference/) в каталог скиллов вашего агента, например `~/.claude/skills/` или каталог скиллов используемой среды.
 3. Папки дел держите отдельно от папки скилла.
 4. Пока скилл не опубликован: храните его в приватном репозитории.
 
@@ -76,6 +76,8 @@ Contents:
 - `reference/reading-rules.md` — reading rules for metric books, revision lists, confession lists and printed pre-reform texts.
 - `reference/sources.md` — sources for Russia, Belarus, Ukraine, Poland, Karelia/Olonets, Siberia and Leningrad/blockade, with access notes.
 - `reference/case-registers.md` — case folder layout, register columns and templates.
+- `LICENSE` — the MIT License for this repository.
+- `NOTICE.md` — third-party attributions.
 
 Hard rules: never research living people; no fabrication, cite fond/opis/delo/list and URL; do not take family recollections on faith, verify them; no bypassing site protections; no closed records; ask before installing third-party code; never change shared online trees.
 
@@ -116,14 +118,12 @@ Texts were paraphrased and reworked; no verbatim passages from the origin projec
 
 ### Licenses
 
-- MIT and Apache-2.0 allow copying and modification if notices are kept. If the skill is distributed, include the MIT license texts of the origin projects and the Apache-2.0 notice.
-- CC BY 4.0 requires attribution; the source is credited in the table.
-- **PolyForm Noncommercial 1.0.0** (family-tree-builder) permits noncommercial use only. Its techniques are therefore paraphrased, not copied. Fine for personal noncommercial use; re-check before publishing or commercial use.
-- **GPL-3.0** (isaac-familysearch) requires derivative works to be GPL. Only one search behaviour was paraphrased; no code was used.
+This repository is released under the MIT License; see `LICENSE`.
+Third-party notices are in `NOTICE.md`. The PolyForm Noncommercial and GPL-3.0 projects contributed only paraphrased ideas, with no copied text or code.
 
 ### Installation
 
 1. Review the files.
-2. Copy the `ex-ussr-genealogy-research` folder (SKILL.md, README.md, reference/) into your agent's skills directory, for example `~/.claude/skills/` or the skills directory of your environment.
+2. Copy the `ex-ussr-genealogy-research` folder (SKILL.md, README.md, LICENSE, NOTICE.md, reference/) into your agent's skills directory, for example `~/.claude/skills/` or the skills directory of your environment.
 3. Keep case folders separate from the skill folder.
 4. Until it is published, keep it in a private repository.

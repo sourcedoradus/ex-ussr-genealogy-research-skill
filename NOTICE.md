@@ -1,6 +1,6 @@
 # NOTICE
 
-This skill paraphrases and adapts techniques from the origin projects listed below. No verbatim passages, scripts, models, or data from those projects are included. This file records third-party attributions; it does not license this repository.
+This skill paraphrases and adapts techniques from the origin projects listed below. No verbatim passages, scripts, models, or data from those projects are included. This file records third-party attributions. This repository is licensed under the MIT License; see LICENSE.
 
 ## Origin projects
 
