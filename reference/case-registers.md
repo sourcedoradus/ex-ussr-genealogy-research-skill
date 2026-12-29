@@ -85,3 +85,14 @@ Generic layout. Adapt column names to the user's tracker if one exists. Keep cas
 ```
 
 Replace every placeholder with real values from the registers; never leave invented references.
+
+## Consistency checks before export
+
+Run these on the registers or a GEDCOM copy before exporting or publishing a tree. Each hit is a question to resolve against the records, not an automatic correction.
+
+- **Parent age.** Flag a mother younger than about 13 or older than about 52 at a child's birth, and a father younger than about 14 or older than about 80. Old Style / New Style differences and estimated birth years can explain small overruns.
+- **Posthumous births.** A child born more than about 10 months after the father's death, or any child born after the mother's death, points to a wrong date, a wrong parent or a namesake.
+- **Order of events.** A child born before a parent, a marriage before the age of about 13, or a burial before the death date needs re-reading of the scan.
+- **Loops and duplicates.** A person who becomes their own ancestor, or a family link that appears on one person but not the other, usually means two namesakes were merged or a pointer is broken.
+- **Possibly living.** Treat anyone without a recorded death who was born less than about 110 years ago as possibly living: keep them out of public exports and do not research them.
+- **Stable source identifiers.** Never delete or reuse an artifact or source ID. If a source turns out to be wrong or a duplicate, mark it withdrawn with a reason and keep the row, so that older citations still resolve.

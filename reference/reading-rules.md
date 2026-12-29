@@ -81,6 +81,15 @@ Locating one household in a long revision list is a search problem, not a transc
 - Record contested readings instead of choosing silently.
 - Keep superseded readings in a list so that corrections reach every place that used the old reading.
 
+## Calendar: Old Style and New Style
+
+- Church, civil and most official records of the Russian Empire before February 1918 are dated by the Julian calendar (Old Style). The Soviet switch made 31 January 1918 (O.S.) followed by 14 February 1918 (N.S.).
+- The gap is 11 days in the 18th century (from 1 March 1700), 12 days in the 19th century (from 1 March 1800), and 13 days from 1 March 1900 until the switch.
+- Family trees, gravestones, Soviet documents and online trees often give a pre-1918 birth date already converted to New Style, sometimes without saying so. Before declaring a mismatch, compare the record date with the tree date both as written and shifted by the gap for that century.
+- A date that matches only after conversion is a match to test, not proof: two different people baptised in the same parish can share a date. Check parents, godparents and place on the record itself.
+- Polish, Lithuanian and Catholic parishes in the Russian Empire often wrote both dates (e.g. "6/18"); record both as written.
+- In the registers, keep the date exactly as written and note the calendar (O.S./N.S.) separately; convert only in a derived column.
+
 ## Contradiction checks after reading
 
 Each finding is a reason to look at the scan again, not a correction:

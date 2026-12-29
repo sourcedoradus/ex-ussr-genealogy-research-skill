@@ -63,6 +63,7 @@ Civil registry (ЗАГС) records of recent decades are issued to relatives on r
 
 | Source | URL | Use | Access notes |
 |---|---|---|---|
+| Koreni (Корені) | https://koreni.org.ua/ | Full-text search across volunteer indexes of Ukrainian records (census lists, metric books, revision lists), with spelling-tolerant matching | Indexes are leads; each table names its archive reference, so follow it to the scan. Surnames match loosely, so check that a hit is the same surname and not a longer one containing it. |
 | Inventarium | https://inventarium.org.ua/ | Volunteer index of estate inventories, lustrations and urbarii bound into other files; search by settlement and follow the file reference | Useful for estate and household lists; follow the file reference to the archive. |
 
 ## Poland
@@ -111,3 +112,13 @@ Revision lists and metric books of Olonets parishes may also be on Yandex Archiv
 | "Ves Peterburg / Ves Leningrad" address books (РНБ) | https://nlr.ru/cont/v_l/oglav.php | Residents and addresses, 19th–20th century | Address-book entries; spelling and addresses can lag behind other records. |
 | Nekropol SPb | https://nekropol-spb.ru/ | Cemetery burials in Saint Petersburg | Some search pages may return errors; retry through a regional tunnel and use web search as a fallback. |
 | Other cemetery indexes (pomnim.pro, skorbim.com) | — | Burials | Coverage is partial; confirm burials on cemetery or archive records. |
+
+## Reference lists, gazetteers and HTR data
+
+| Source | URL | Use | Access notes |
+|---|---|---|---|
+| GOV historical gazetteer | https://gov.genealogy.net/ | Historical places with their changing administrative and church (parish) affiliations, including the western provinces of the Russian Empire | Useful to find which parish a village belonged to in a given year. May block automated access; use it manually and do not bypass the block. |
+| World Historical Gazetteer | https://whgazetteer.org/ | Historical place names linked across gazetteers | Good for alternate names and spellings of a place; most API endpoints need a token. |
+| HTR-United | https://htr-united.github.io/ | Catalogue of open ground-truth datasets for handwritten and printed text recognition | For finding training or evaluation data for a local recognition model; check each dataset's own license. |
+| Awesome Genealogy | https://github.com/lgg/awesome-genealogy | Curated list of genealogy apps, archives, transcription tools and data standards | A starting list; check each entry before relying on it. |
+| Awesome Genealogy Dev | https://github.com/Vaporjawn/awesome-genealogy-dev | Developer list: GEDCOM libraries, record-linkage tools, HTR toolkits, gazetteers, archive APIs with auth and rate limits | Useful when choosing local tools; install nothing without reading its code and pinning versions. |

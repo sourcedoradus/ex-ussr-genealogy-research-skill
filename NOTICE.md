@@ -20,6 +20,7 @@ This skill paraphrases and adapts techniques from the origin projects listed bel
 | mikhkonkov/CRNN-finetuned | https://github.com/mikhkonkov/CRNN-finetuned | Apache-2.0 |
 | AButon-8/iskra_ocr | https://github.com/AButon-8/iskra_ocr | Apache-2.0 |
 | konstantinkozhin/manuscript-ocr | https://github.com/konstantinkozhin/manuscript-ocr | MIT |
+| Typhon0/stemma-genealogy | https://github.com/Typhon0/stemma-genealogy | MIT |
 | ru-tunnel-fallback (internal rule) | — | — |
 
 ## MIT permission notice
@@ -58,6 +59,7 @@ Copyright lines:
 - Copyright (c) 2026 Szczepan Serwatka — sserwatka-sketch/polish-genealogy-ai-starter-kit
 - Copyright (c) 2026 Andrew C. Young (andrew@vaelen.org) — vaelen/gedcom-skills
 - Copyright (c) 2026 konstantinkozhin — konstantinkozhin/manuscript-ocr
+- Copyright (c) 2025 Stemma contributors — Typhon0/stemma-genealogy
 
 ## Apache-2.0 attribution
 
@@ -118,6 +120,8 @@ verso-genealogy/articles is licensed under CC BY 4.0. The articles site credits 
 ## Paraphrased ideas only
 
 Felixosk/family-tree-builder (PolyForm Noncommercial 1.0.0) and desouzawizard/isaac-familysearch (GPL-3.0) contributed only paraphrased ideas. No text was copied from either project.
+
+mrjunkyrr123/poisk-predkov (no license file) inspired, in idea only, the reminder to compare pre-1918 dates in both Old Style and New Style before rejecting a match. The wording and rules in reference/reading-rules.md are this skill's own.
 
 ## Internal rule
 

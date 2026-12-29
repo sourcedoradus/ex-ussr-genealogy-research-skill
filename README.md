@@ -38,6 +38,8 @@
 | [mikhkonkov/CRNN-finetuned](https://github.com/mikhkonkov/CRNN-finetuned) | Apache-2.0 | Упомянут как необязательный локальный инструмент распознавания рукописей. |
 | [AButon-8/iskra_ocr](https://github.com/AButon-8/iskra_ocr) | Apache-2.0 | Упомянут как необязательный локальный инструмент для печатного дореформенного текста. |
 | [konstantinkozhin/manuscript-ocr](https://github.com/konstantinkozhin/manuscript-ocr) | MIT | Рассмотрен как запасной локальный вариант распознавания целых листов; в скилл не включён из-за оговорок при установке. |
+| [Typhon0/stemma-genealogy](https://github.com/Typhon0/stemma-genealogy) | MIT, © 2025 Stemma contributors | Проверки согласованности древа перед экспортом (возраст родителей, посмертные рождения, циклы, «возможно живые», неизменяемые идентификаторы источников). |
+| [mrjunkyrr123/poisk-predkov](https://github.com/mrjunkyrr123/poisk-predkov) | без лицензии | Только идея: сверять даты до 1918 г. и по старому, и по новому стилю. |
 | ru-tunnel-fallback (внутреннее правило) | — | Обобщено до «повторить через региональный VPN/прокси пользователя». |
 
 Тексты пересказаны и переработаны; дословных фрагментов из исходных проектов нет. Скрипты, модели и данные исходных проектов не включены.
@@ -105,6 +107,8 @@ The tunnel rule is generalised: when a regional archive or database returns 403,
 | [mikhkonkov/CRNN-finetuned](https://github.com/mikhkonkov/CRNN-finetuned) | Apache-2.0 | Mentioned as an optional local handwriting recognition tool. |
 | [AButon-8/iskra_ocr](https://github.com/AButon-8/iskra_ocr) | Apache-2.0 | Mentioned as an optional local tool for printed pre-reform text. |
 | [konstantinkozhin/manuscript-ocr](https://github.com/konstantinkozhin/manuscript-ocr) | MIT | Considered as a fallback local tool for whole pages; not included because of installation caveats. |
+| [Typhon0/stemma-genealogy](https://github.com/Typhon0/stemma-genealogy) | MIT, © 2025 Stemma contributors | Tree consistency checks before export (parent ages, posthumous births, loops, possibly-living, stable source IDs). |
+| [mrjunkyrr123/poisk-predkov](https://github.com/mrjunkyrr123/poisk-predkov) | no license | Idea only: compare pre-1918 dates in both Old Style and New Style. |
 | ru-tunnel-fallback (internal rule) | — | Generalised to "retry through a user-provided regional VPN/proxy". |
 
 Texts were paraphrased and reworked; no verbatim passages from the origin projects are included. No scripts, models or data from the origin projects are bundled.
