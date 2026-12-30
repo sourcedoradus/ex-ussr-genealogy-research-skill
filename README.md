@@ -13,6 +13,7 @@
 - `reference/reading-rules.md` — правила чтения метрических книг, ревизских сказок, исповедных росписей и печатных дореформенных текстов.
 - `reference/sources.md` — источники по России, Беларуси, Украине, Польше, Карелии/Олонецкой губернии, Сибири и Ленинграду/блокаде, с заметками о доступе.
 - `reference/case-registers.md` — структура папки дела, колонки реестров и шаблоны.
+- `reference/search-validation.md` — проверка охвата прежних поисков, записи пустых поисков, расхождения каталога, перемещённые дела, библиографические указатели, захоронения, советская гражданская биография, несовпадение фамилии/отчества.
 - `LICENSE` — лицензия MIT этого репозитория.
 - `NOTICE.md` — уведомления третьих сторон.
 
@@ -40,6 +41,7 @@
 | [konstantinkozhin/manuscript-ocr](https://github.com/konstantinkozhin/manuscript-ocr) | MIT | Рассмотрен как запасной локальный вариант распознавания целых листов; в скилл не включён из-за оговорок при установке. |
 | [Typhon0/stemma-genealogy](https://github.com/Typhon0/stemma-genealogy) | MIT, © 2025 Stemma contributors | Проверки согласованности древа перед экспортом (возраст родителей, посмертные рождения, циклы, «возможно живые», неизменяемые идентификаторы источников). |
 | [mrjunkyrr123/poisk-predkov](https://github.com/mrjunkyrr123/poisk-predkov) | без лицензии | Только идея: сверять даты до 1918 г. и по старому, и по новому стилю. |
+| [semanticmeaning/kinship-kit](https://github.com/semanticmeaning/kinship-kit) | MIT, © 2026 kinship-kit contributors, Denis Shiryaev | Проверка поисковой выдачи (охват прежнего запроса, смысл индексного поля, единица совпадения), поля «что не следует» и «когда повторить» для пустых поисков, расхождения каталога, перемещённые дела, библиографические указатели, захоронения, советская гражданская биография, несовпадение фамилии/отчества ребёнка. |
 | ru-tunnel-fallback (внутреннее правило) | — | Обобщено до «повторить через региональный VPN/прокси пользователя». |
 
 Тексты пересказаны и переработаны; дословных фрагментов из исходных проектов нет. Скрипты, модели и данные исходных проектов не включены.
@@ -82,6 +84,7 @@ Contents:
 - `reference/reading-rules.md` — reading rules for metric books, revision lists, confession lists and printed pre-reform texts.
 - `reference/sources.md` — sources for Russia, Belarus, Ukraine, Poland, Karelia/Olonets, Siberia and Leningrad/blockade, with access notes.
 - `reference/case-registers.md` — case folder layout, register columns and templates.
+- `reference/search-validation.md` — checking earlier search coverage, negative-search records, catalogue conflicts, moved files, bibliographic indexes, burials, Soviet civil biography, surname/patronymic mismatches.
 - `LICENSE` — the MIT License for this repository.
 - `NOTICE.md` — third-party attributions.
 
@@ -109,6 +112,7 @@ The tunnel rule is generalised: when a regional archive or database returns 403,
 | [konstantinkozhin/manuscript-ocr](https://github.com/konstantinkozhin/manuscript-ocr) | MIT | Considered as a fallback local tool for whole pages; not included because of installation caveats. |
 | [Typhon0/stemma-genealogy](https://github.com/Typhon0/stemma-genealogy) | MIT, © 2025 Stemma contributors | Tree consistency checks before export (parent ages, posthumous births, loops, possibly-living, stable source IDs). |
 | [mrjunkyrr123/poisk-predkov](https://github.com/mrjunkyrr123/poisk-predkov) | no license | Idea only: compare pre-1918 dates in both Old Style and New Style. |
+| [semanticmeaning/kinship-kit](https://github.com/semanticmeaning/kinship-kit) | MIT, © 2026 kinship-kit contributors, Denis Shiryaev | Search-result validation (coverage of an earlier query, meaning of an indexed field, unit of match), "disallowed inference" and "repeat when" fields for empty searches, catalogue conflicts, moved files, bibliographic indexes, burials, Soviet civil biography, child surname/patronymic mismatch. |
 | ru-tunnel-fallback (internal rule) | — | Generalised to "retry through a user-provided regional VPN/proxy". |
 
 Texts were paraphrased and reworked; no verbatim passages from the origin projects are included. No scripts, models or data from the origin projects are bundled.

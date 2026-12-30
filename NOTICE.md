@@ -21,6 +21,7 @@ This skill paraphrases and adapts techniques from the origin projects listed bel
 | AButon-8/iskra_ocr | https://github.com/AButon-8/iskra_ocr | Apache-2.0 |
 | konstantinkozhin/manuscript-ocr | https://github.com/konstantinkozhin/manuscript-ocr | MIT |
 | Typhon0/stemma-genealogy | https://github.com/Typhon0/stemma-genealogy | MIT |
+| semanticmeaning/kinship-kit | https://github.com/semanticmeaning/kinship-kit | MIT |
 | ru-tunnel-fallback (internal rule) | — | — |
 
 ## MIT permission notice
@@ -60,6 +61,7 @@ Copyright lines:
 - Copyright (c) 2026 Andrew C. Young (andrew@vaelen.org) — vaelen/gedcom-skills
 - Copyright (c) 2026 konstantinkozhin — konstantinkozhin/manuscript-ocr
 - Copyright (c) 2025 Stemma contributors — Typhon0/stemma-genealogy
+- Copyright (c) 2026 kinship-kit contributors; Copyright (c) 2026 Denis Shiryaev — semanticmeaning/kinship-kit
 
 ## Apache-2.0 attribution
 

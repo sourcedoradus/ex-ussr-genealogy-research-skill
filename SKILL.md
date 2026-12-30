@@ -27,6 +27,7 @@ Detailed material lives in `reference/`:
 - `reference/reading-rules.md` — how to read metric books, revision lists, confession lists and printed pre-reform texts.
 - `reference/sources.md` — source lists by country and region, with access notes.
 - `reference/case-registers.md` — case folder layout, register columns and templates.
+- `reference/search-validation.md` — checking what an earlier search really covered, negative-search records, catalogue conflicts, moved files, bibliographic indexes, burials, Soviet civil biography and surname/patronymic mismatches.
 
 ## Language
 

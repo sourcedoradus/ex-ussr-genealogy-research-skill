@@ -41,9 +41,9 @@ Generic layout. Adapt column names to the user's tracker if one exists. Keep cas
 `tie_kind`: biological / legal / adoptive / foster / step / household / hypothesis.
 
 **search-log.csv**
-`search_id, timestamp, target_person_ids, goal, query, language, source, filters, access_route, result_status, artifact_ids, blocker, next_step`
+`search_id, timestamp, target_person_ids, goal, query, language, source, filters, access_route, result_status, artifact_ids, blocker, next_step, disallowed_inference, repeat_when`
 
-`access_route`: direct / regional tunnel / web archive. `result_status`: found / empty / partial / not indexed / blocked / pending user.
+`access_route`: direct / regional tunnel / web archive. `result_status`: found / empty / partial / not indexed / blocked / pending user. For `empty`, fill `disallowed_inference` (what the empty result does not show) and `repeat_when` (the new basis that would justify repeating it); see `search-validation.md`.
 
 **coverage.csv**
 `coverage_id, source, parish_or_collection, record_type, years, status, last_checked, gaps_and_notes`
