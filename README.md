@@ -14,6 +14,7 @@
 - `reference/sources.md` — источники по России, Беларуси, Украине, Польше, Карелии/Олонецкой губернии, Сибири и Ленинграду/блокаде, с заметками о доступе.
 - `reference/case-registers.md` — структура папки дела, колонки реестров и шаблоны.
 - `reference/search-validation.md` — проверка охвата прежних поисков, записи пустых поисков, расхождения каталога, перемещённые дела, библиографические указатели, захоронения, советская гражданская биография, несовпадение фамилии/отчества.
+- `reference/multiscript-reading.md` — чтение латинских, польских, русских дореформенных записей и куррента, поиск по распознанному тексту и проверка распознавания.
 - `LICENSE` — лицензия MIT этого репозитория.
 - `NOTICE.md` — уведомления третьих сторон.
 
@@ -42,6 +43,10 @@
 | [Typhon0/stemma-genealogy](https://github.com/Typhon0/stemma-genealogy) | MIT, © 2025 Stemma contributors | Проверки согласованности древа перед экспортом (возраст родителей, посмертные рождения, циклы, «возможно живые», неизменяемые идентификаторы источников). |
 | [mrjunkyrr123/poisk-predkov](https://github.com/mrjunkyrr123/poisk-predkov) | без лицензии | Только идея: сверять даты до 1918 г. и по старому, и по новому стилю. |
 | [semanticmeaning/kinship-kit](https://github.com/semanticmeaning/kinship-kit) | MIT, © 2026 kinship-kit contributors, Denis Shiryaev | Проверка поисковой выдачи (охват прежнего запроса, смысл индексного поля, единица совпадения), поля «что не следует» и «когда повторить» для пустых поисков, расхождения каталога, перемещённые дела, библиографические указатели, захоронения, советская гражданская биография, несовпадение фамилии/отчества ребёнка. |
+| [AlfaCoder/ahnenforschung-skill](https://github.com/AlfaCoder/ahnenforschung-skill) | MIT, © 2026 Dave Foksa | Порядок разбора трудного почерка, формулы латинских, польских и русских записей, ограничения указателей книги (пересказ). |
+| [Michi120600/ahnenforschung-skill](https://github.com/Michi120600/ahnenforschung-skill) | MIT, © 2026 Michi120600 | Различение похожих букв куррента и женское окончание -in (пересказ). |
+| [amarin/lexicon](https://github.com/amarin/lexicon) | MIT, © 2026 Aleksey Marin | Отдельная нормализованная копия текста для поиска в дореформенной орфографии. |
+| [13fragments/kurrent-pages](https://github.com/13fragments/kurrent-pages) | код Apache-2.0, документация CC BY 4.0, Christian Gruber | Проверка распознавания на целых страницах: отдельный учёт имён и дат, выдуманного текста (пересказ). |
 | ru-tunnel-fallback (внутреннее правило) | — | Обобщено до «повторить через региональный VPN/прокси пользователя». |
 
 Тексты пересказаны и переработаны; дословных фрагментов из исходных проектов нет. Скрипты, модели и данные исходных проектов не включены.
@@ -85,6 +90,7 @@ Contents:
 - `reference/sources.md` — sources for Russia, Belarus, Ukraine, Poland, Karelia/Olonets, Siberia and Leningrad/blockade, with access notes.
 - `reference/case-registers.md` — case folder layout, register columns and templates.
 - `reference/search-validation.md` — checking earlier search coverage, negative-search records, catalogue conflicts, moved files, bibliographic indexes, burials, Soviet civil biography, surname/patronymic mismatches.
+- `reference/multiscript-reading.md` — reading Latin, Polish, pre-reform Russian and Kurrent records, searching recognised text and checking recognition tools.
 - `LICENSE` — the MIT License for this repository.
 - `NOTICE.md` — third-party attributions.
 
@@ -113,6 +119,10 @@ The tunnel rule is generalised: when a regional archive or database returns 403,
 | [Typhon0/stemma-genealogy](https://github.com/Typhon0/stemma-genealogy) | MIT, © 2025 Stemma contributors | Tree consistency checks before export (parent ages, posthumous births, loops, possibly-living, stable source IDs). |
 | [mrjunkyrr123/poisk-predkov](https://github.com/mrjunkyrr123/poisk-predkov) | no license | Idea only: compare pre-1918 dates in both Old Style and New Style. |
 | [semanticmeaning/kinship-kit](https://github.com/semanticmeaning/kinship-kit) | MIT, © 2026 kinship-kit contributors, Denis Shiryaev | Search-result validation (coverage of an earlier query, meaning of an indexed field, unit of match), "disallowed inference" and "repeat when" fields for empty searches, catalogue conflicts, moved files, bibliographic indexes, burials, Soviet civil biography, child surname/patronymic mismatch. |
+| [AlfaCoder/ahnenforschung-skill](https://github.com/AlfaCoder/ahnenforschung-skill) | MIT, © 2026 Dave Foksa | Step-by-step reading of difficult hands, formulas of Latin, Polish and Russian records, limits of book indexes (paraphrased). |
+| [Michi120600/ahnenforschung-skill](https://github.com/Michi120600/ahnenforschung-skill) | MIT, © 2026 Michi120600 | Distinguishing similar Kurrent letters and the feminine ending -in (paraphrased). |
+| [amarin/lexicon](https://github.com/amarin/lexicon) | MIT, © 2026 Aleksey Marin | Separate normalised search copy for pre-reform orthography. |
+| [13fragments/kurrent-pages](https://github.com/13fragments/kurrent-pages) | code Apache-2.0, documentation CC BY 4.0, Christian Gruber | Checking recognition on whole pages, with separate counts for names, dates and fabricated text (paraphrased). |
 | ru-tunnel-fallback (internal rule) | — | Generalised to "retry through a user-provided regional VPN/proxy". |
 
 Texts were paraphrased and reworked; no verbatim passages from the origin projects are included. No scripts, models or data from the origin projects are bundled.

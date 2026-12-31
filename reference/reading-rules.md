@@ -71,7 +71,7 @@ Locating one household in a long revision list is a search problem, not a transc
 
 ## Mixed scripts
 
-- In western provinces records may mix Cyrillic, Latin and Polish. Read Cyrillic and Latin lines with the matching approach, and keep both spellings.
+- In western provinces records may mix Cyrillic, Latin and Polish. Read Cyrillic and Latin lines with the matching approach, and keep both spellings. See [multiscript-reading.md](multiscript-reading.md).
 
 ## Recording a reading
 

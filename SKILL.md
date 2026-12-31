@@ -28,6 +28,7 @@ Detailed material lives in `reference/`:
 - `reference/sources.md` — source lists by country and region, with access notes.
 - `reference/case-registers.md` — case folder layout, register columns and templates.
 - `reference/search-validation.md` — checking what an earlier search really covered, negative-search records, catalogue conflicts, moved files, bibliographic indexes, burials, Soviet civil biography and surname/patronymic mismatches.
+- `reference/multiscript-reading.md` — difficult handwriting, Latin, Polish and pre-reform Russian records, Kurrent, searching recognised text and testing recognition tools.
 
 ## Language
 
@@ -104,7 +105,7 @@ Column suggestions are in `reference/case-registers.md`.
 
 ### 4. Record reading rules (summary)
 
-Full rules: `reference/reading-rules.md`.
+Full rules: `reference/reading-rules.md`; for Latin, Polish and Kurrent records and for searching recognised text, see `reference/multiscript-reading.md`.
 
 - Save the full-resolution image where the site allows it instead of fighting the viewer. Crop the record; do not downscale the whole page.
 - **Two scales:** use the page or part crop to locate a record, then re-crop **every name that will be recorded** at 4–5× or more, not only doubtful ones.

@@ -22,6 +22,10 @@ This skill paraphrases and adapts techniques from the origin projects listed bel
 | konstantinkozhin/manuscript-ocr | https://github.com/konstantinkozhin/manuscript-ocr | MIT |
 | Typhon0/stemma-genealogy | https://github.com/Typhon0/stemma-genealogy | MIT |
 | semanticmeaning/kinship-kit | https://github.com/semanticmeaning/kinship-kit | MIT |
+| AlfaCoder/ahnenforschung-skill | https://github.com/AlfaCoder/ahnenforschung-skill | MIT |
+| Michi120600/ahnenforschung-skill | https://github.com/Michi120600/ahnenforschung-skill | MIT |
+| amarin/lexicon | https://github.com/amarin/lexicon | MIT |
+| 13fragments/kurrent-pages | https://github.com/13fragments/kurrent-pages | Apache-2.0 (code); CC BY 4.0 (documentation) |
 | ru-tunnel-fallback (internal rule) | — | — |
 
 ## MIT permission notice
@@ -62,6 +66,9 @@ Copyright lines:
 - Copyright (c) 2026 konstantinkozhin — konstantinkozhin/manuscript-ocr
 - Copyright (c) 2025 Stemma contributors — Typhon0/stemma-genealogy
 - Copyright (c) 2026 kinship-kit contributors; Copyright (c) 2026 Denis Shiryaev — semanticmeaning/kinship-kit
+- Copyright (c) 2026 Dave Foksa (ahnenforschung-mit-ki.de) — AlfaCoder/ahnenforschung-skill
+- Copyright (c) 2026 Michi120600 — Michi120600/ahnenforschung-skill
+- Copyright (c) 2026 Aleksey Marin — amarin/lexicon
 
 ## Apache-2.0 attribution
 
@@ -118,6 +125,8 @@ limitations under the License.
 ## CC BY 4.0
 
 verso-genealogy/articles is licensed under CC BY 4.0. The articles site credits the texts as © Дмитрий Мальчиков. This skill uses those articles as the basis for marking reading confidence and checking names and dates against the scan. Source: https://github.com/verso-genealogy/articles — https://creativecommons.org/licenses/by/4.0/
+
+The evaluation guidance in reference/multiscript-reading.md is paraphrased from Kurrent Pages Benchmark by Christian Gruber (13fragments), https://github.com/13fragments/kurrent-pages. Its documentation is licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. No code from the project is included.
 
 ## Paraphrased ideas only
 
