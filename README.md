@@ -47,6 +47,10 @@
 | [Michi120600/ahnenforschung-skill](https://github.com/Michi120600/ahnenforschung-skill) | MIT, © 2026 Michi120600 | Различение похожих букв куррента и женское окончание -in (пересказ). |
 | [amarin/lexicon](https://github.com/amarin/lexicon) | MIT, © 2026 Aleksey Marin | Отдельная нормализованная копия текста для поиска в дореформенной орфографии. |
 | [13fragments/kurrent-pages](https://github.com/13fragments/kurrent-pages) | код Apache-2.0, документация CC BY 4.0, Christian Gruber | Проверка распознавания на целых страницах: отдельный учёт имён и дат, выдуманного текста (пересказ). |
+| [juliendelrio/my-genealogy-agent](https://github.com/juliendelrio/my-genealogy-agent) | Apache-2.0, © 2026 juliendelrio | Виды пустого результата и контрольный поиск, «слабое звено» линии, проверка дальнейшей жизни, раскрытие повторов («тоже», «его же»), слепое повторное чтение, вопросы родственникам без подсказки. |
+| [sokol1000letiya/archive-evidence-toolkit](https://github.com/sokol1000letiya/archive-evidence-toolkit) | MIT, © 2026 Archive Evidence Toolkit maintainers | Одно событие в нескольких копиях (подлинник, консисторский дубликат, выписка) — общий ключ, не независимые подтверждения. |
+| [Booyaka101/manyhands](https://github.com/Booyaka101/manyhands) | MIT, © 2026 Booyaka101 | Подсветка расхождений между несколькими локальными распознавателями и её ограничения на плотной скорописи. |
+| [kshchuk/metrikon](https://github.com/kshchuk/metrikon) | AGPL-3.0-or-later | Только идея: выбор распознавателя по типу строки по измеренной ошибке, неизменяемый журнал ручных исправлений. |
 | ru-tunnel-fallback (внутреннее правило) | — | Обобщено до «повторить через региональный VPN/прокси пользователя». |
 
 Тексты пересказаны и переработаны; дословных фрагментов из исходных проектов нет. Скрипты, модели и данные исходных проектов не включены.
@@ -123,6 +127,10 @@ The tunnel rule is generalised: when a regional archive or database returns 403,
 | [Michi120600/ahnenforschung-skill](https://github.com/Michi120600/ahnenforschung-skill) | MIT, © 2026 Michi120600 | Distinguishing similar Kurrent letters and the feminine ending -in (paraphrased). |
 | [amarin/lexicon](https://github.com/amarin/lexicon) | MIT, © 2026 Aleksey Marin | Separate normalised search copy for pre-reform orthography. |
 | [13fragments/kurrent-pages](https://github.com/13fragments/kurrent-pages) | code Apache-2.0, documentation CC BY 4.0, Christian Gruber | Checking recognition on whole pages, with separate counts for names, dates and fabricated text (paraphrased). |
+| [juliendelrio/my-genealogy-agent](https://github.com/juliendelrio/my-genealogy-agent) | Apache-2.0, © 2026 juliendelrio | Kinds of empty result and control searches, weakest link in a line, later-life checks, expanding repeat marks, blind second reading, open questions to relatives. |
+| [sokol1000letiya/archive-evidence-toolkit](https://github.com/sokol1000letiya/archive-evidence-toolkit) | MIT, © 2026 Archive Evidence Toolkit maintainers | One event in several copies (original, consistory duplicate, extract) kept under a shared key and not counted as independent corroboration. |
+| [Booyaka101/manyhands](https://github.com/Booyaka101/manyhands) | MIT, © 2026 Booyaka101 | Highlighting disagreements between several local recognisers, and its limits on dense cursive. |
+| [kshchuk/metrikon](https://github.com/kshchuk/metrikon) | AGPL-3.0-or-later | Idea only: choosing a recogniser per kind of line by measured error; append-only log of human corrections. |
 | ru-tunnel-fallback (internal rule) | — | Generalised to "retry through a user-provided regional VPN/proxy". |
 
 Texts were paraphrased and reworked; no verbatim passages from the origin projects are included. No scripts, models or data from the origin projects are bundled.

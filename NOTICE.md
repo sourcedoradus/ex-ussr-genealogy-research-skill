@@ -26,6 +26,10 @@ This skill paraphrases and adapts techniques from the origin projects listed bel
 | Michi120600/ahnenforschung-skill | https://github.com/Michi120600/ahnenforschung-skill | MIT |
 | amarin/lexicon | https://github.com/amarin/lexicon | MIT |
 | 13fragments/kurrent-pages | https://github.com/13fragments/kurrent-pages | Apache-2.0 (code); CC BY 4.0 (documentation) |
+| juliendelrio/my-genealogy-agent | https://github.com/juliendelrio/my-genealogy-agent | Apache-2.0 |
+| sokol1000letiya/archive-evidence-toolkit | https://github.com/sokol1000letiya/archive-evidence-toolkit | MIT |
+| Booyaka101/manyhands | https://github.com/Booyaka101/manyhands | MIT |
+| kshchuk/metrikon | https://github.com/kshchuk/metrikon | AGPL-3.0-or-later |
 | ru-tunnel-fallback (internal rule) | — | — |
 
 ## MIT permission notice
@@ -69,6 +73,8 @@ Copyright lines:
 - Copyright (c) 2026 Dave Foksa (ahnenforschung-mit-ki.de) — AlfaCoder/ahnenforschung-skill
 - Copyright (c) 2026 Michi120600 — Michi120600/ahnenforschung-skill
 - Copyright (c) 2026 Aleksey Marin — amarin/lexicon
+- Copyright (c) 2026 Archive Evidence Toolkit maintainers — sokol1000letiya/archive-evidence-toolkit
+- Copyright (c) 2026 Booyaka101 — Booyaka101/manyhands
 
 ## Apache-2.0 attribution
 
@@ -133,6 +139,14 @@ The evaluation guidance in reference/multiscript-reading.md is paraphrased from 
 Felixosk/family-tree-builder (PolyForm Noncommercial 1.0.0) and desouzawizard/isaac-familysearch (GPL-3.0) contributed only paraphrased ideas. No text was copied from either project.
 
 mrjunkyrr123/poisk-predkov (no license file) inspired, in idea only, the reminder to compare pre-1918 dates in both Old Style and New Style before rejecting a match. The wording and rules in reference/reading-rules.md are this skill's own.
+
+kshchuk/metrikon (AGPL-3.0-or-later) inspired, in idea only, choosing a recognition tool per kind of line by measured error on hand-corrected lines and keeping human corrections append-only across machine re-runs (reference/multiscript-reading.md). No text or code was copied.
+
+## Adapted techniques (2027-01-01)
+
+- juliendelrio/my-genealogy-agent, Apache-2.0, © 2026 juliendelrio (which itself credits zenekax/arbol-genealogico, MIT): kinds of empty result and a control search with a known answer (reference/search-validation.md); weakest link in a line and later life events (reference/case-registers.md); expanding repeat marks, transcribing before comparing and blind second reading (reference/reading-rules.md); open questions before showing a name to relatives (SKILL.md). Rewritten in this skill's own words and adapted to records of the former USSR and Russian Empire.
+- sokol1000letiya/archive-evidence-toolkit, MIT, © 2026 Archive Evidence Toolkit maintainers: one event recorded in several copies kept under a shared key and not counted as independent corroboration (reference/case-registers.md).
+- Booyaka101/manyhands, MIT, © 2026 Booyaka101: highlighting words on which several local recognisers disagree, and its published caveat that on dense cursive most words get flagged (reference/multiscript-reading.md).
 
 ## Internal rule
 

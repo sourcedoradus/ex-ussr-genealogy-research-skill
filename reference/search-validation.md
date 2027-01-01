@@ -16,6 +16,15 @@ Log every empty search with, in addition to the usual columns:
 
 Do not repeat a logged empty search without a new basis, and do not cite it as proof of absence outside the coverage it states. A failed access (error page, block, timeout, captcha) is not a negative result at all; log it as blocked.
 
+State which kind of empty result it is; only the first can close a source, and even then a misreading remains possible:
+- **read in full** — every page or entry of the stated coverage was opened and the record is not there;
+- **read in part** — for example only the first page of search results, or only some years of a book;
+- **not online** — the book or file exists but no images or index are available;
+- **restricted** — access needs a reading room, a request or a login the user has not given;
+- **site error** — a failure to retry another day (log as blocked, as above).
+
+**Control search before "not in the database".** Before writing that a name is absent from a search service, run a query whose answer you already know (a very common local surname, or a person already found there). If the control also comes back empty, the tool, filter or coverage is the problem, not the ancestor. Try spelling variants and check how much of the relevant fond is actually indexed.
+
 ## Catalogue descriptions and moved documents
 
 - **Levels of description disagree.** A catalogue header, a bound volume, a digital group and a section of the book can differ in place, dates or record type. On a concrete contradiction, compare the nested entry, the title or service frame and a content spread of the section you need. Keep both descriptions and the reason for your choice. Do not reject a suitable volume only because of the general heading, and do not open every plainly unsuitable book.

@@ -88,6 +88,9 @@ Lutheran parish books and some records of the Baltic provinces, Volhynia, Congre
 - Score names, places and dates separately from the overall character error rate: a readable page can still miss most surnames.
 - Count invented text as a separate error. A phrase that is not on the image is worse than a gap marked as illegible.
 - Record which model and version produced each draft. Keep scans local.
+- Choose the tool per kind of line (narrative text, table cell, margin note, printed form) by the error measured on your own hand-corrected lines, not by reputation, and record that choice as a human decision.
+- Keep human corrections in an append-only list that is re-applied after every machine re-run, so a new recognition pass never overwrites a checked reading.
+- Running several local recognisers on one page and highlighting the words they disagree on shows where to look first. On dense cursive most words end up flagged, so it narrows proofreading on clearer hands but does not replace reading the whole entry. Agreement between recognisers is not proof: they can share the same error.
 
 ## Indexes at the end of a book
 

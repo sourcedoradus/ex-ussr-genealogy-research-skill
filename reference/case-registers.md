@@ -94,5 +94,11 @@ Run these on the registers or a GEDCOM copy before exporting or publishing a tre
 - **Posthumous births.** A child born more than about 10 months after the father's death, or any child born after the mother's death, points to a wrong date, a wrong parent or a namesake.
 - **Order of events.** A child born before a parent, a marriage before the age of about 13, or a burial before the death date needs re-reading of the scan.
 - **Loops and duplicates.** A person who becomes their own ancestor, or a family link that appears on one person but not the other, usually means two namesakes were merged or a pointer is broken.
+- **Later life events.** Before attaching a baptism or a death to an ancestor, look at what happens to that person afterwards: a child who died in infancy cannot be the ancestor, and a death cannot belong to a man who fathers children years later.
+- **Weakest link in a line.** A lineage is only as strong as its least certain parent link. Every ancestor above an unproven link is uncertain *as an ancestor*, even when each of their own records is solid. Mark the generation from which a line is uncertain in reports and exports instead of letting proven links above a hypothesis read as proven.
 - **Possibly living.** Treat anyone without a recorded death who was born less than about 110 years ago as possibly living: keep them out of public exports and do not research them.
 - **Stable source identifiers.** Never delete or reuse an artifact or source ID. If a source turns out to be wrong or a duplicate, mark it withdrawn with a reason and keep the row, so that older citations still resolve.
+
+## One event, several copies
+
+The same baptism, marriage or death often survives in several places: the parish original, the consistory duplicate, a later extract or certificate, an index card, a family letter retelling it. Give such entries a shared event key and keep each copy with its own locator, so an audit can see that they describe one event. Copies derived from one entry are not independent corroboration of each other; count them once when weighing evidence, and treat a difference between them (a date, an age, a spelling) as a copying question to resolve against the earliest copy.

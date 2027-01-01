@@ -50,6 +50,7 @@ Locating one household in a long revision list is a search problem, not a transc
 6. The margin can clip patronymics and cannot show a man listed as a son in another household. An empty margin sweep does not prove absence; widen the crop or sweep by given name.
 7. Never fill an illegible age by arithmetic from the other column; leave it out and say why.
 8. Count the people of each household against the page.
+9. **Expand repeat marks.** Lists and censuses often replace a repeated word with a ditto sign, a dash or a word such as «тоже», «его же», «того же» or «оного». In the transcription put the repeated word in square brackets, for example «[крестьянин]»; if it is unclear which word is repeated, write [uncertain]. Social status, village and owner are the values most often lost this way.
 
 ## Confession lists (исповедные росписи)
 
@@ -80,6 +81,8 @@ Locating one household in a long revision list is a search problem, not a transc
 - Mark the reading confidence of each name and date: clear / probable / uncertain.
 - Record contested readings instead of choosing silently.
 - Keep superseded readings in a list so that corrections reach every place that used the old reading.
+- If the expected name is already known, transcribe first and compare afterwards; otherwise you read what you hope to see.
+- **Blind second reading.** For decisive entries, or periodically in a long run, copy the images under neutral file names (A01, A02…), keep the key separately, and have a second reader (a person or a separate agent session) transcribe without the expected names or the first reading. Compare and reopen the image at every difference. An AI re-reader may share the first reader's biases, so this narrows errors but is not full independent confirmation.
 
 ## Calendar: Old Style and New Style
 
